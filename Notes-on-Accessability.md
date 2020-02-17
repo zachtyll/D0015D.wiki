@@ -25,10 +25,10 @@ Create accesskeys/hotkeys: [link](http://www.w3schools.com/tags/att_global_acces
 Navigable: Allow the user to navigate, find content and determine where they are on the website. Use titles that describe the topic or purpose of the page.
 Use HTML rubrics to structure content and use link-text to describe the purpose of the links.
 
-# 3.2
+# Rule 3.2
 Predictability: Make sure that websites are presented in a predictable way. Do not change the order or the content of the navigation bar between different pages.
 
-# 4.1
+# Rule 4.1
 Compatibility: Maximize compatibility with current and future user programs including aid-programs. Correct syntax helps aid-programs such as screen readers understand the website.
 validation can be done via:
 - [w3.org](http://validator.w3.org/)
