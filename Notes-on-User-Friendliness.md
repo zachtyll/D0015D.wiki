@@ -20,4 +20,13 @@ The system should give feedback on the user's actions. For actions that are freq
 Elements which have a tendency to belong together should be grouped. In this way, we can help the user understand the structure of the user interface.
 
 ## 5. Prevent errors and provide simple error-handling
+The user interface should aim to make it impossible for the user to make any serious errors. 
 
+## 6. Allow the user to undo actions
+Actions should be able to be undone to the largest degree possible. This makes the user worry less as it knows which actions are undoable. By allowing the user to make mistakes we encourage exploration as the user knows they can be reversed at any time.
+
+## 7. User Control
+Users do not want to feel at the mercy of a computer system but want to feel like they are in control and that the system is acting upon their requests. The wrong choices are often made and therefore it is important to have easily accessible undo actions and exits.
+
+## 8. Minimal demands of the user's memory
+Humans have a very limited ability to manage their short-time memory and therefore it is required that the display is kept simple and does not unnecessarily use up the user's memory.
