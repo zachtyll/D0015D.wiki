@@ -63,15 +63,18 @@ Sometimes the users in the audience are well known already and no exploration is
 * Future scenarios
 - Users explain their vision of the future and look for solutions beyond the current boundaries.
 
-There are also a number of ways to recieve insights about the users without having them personally participate:
+There are also a number of ways to receive insights about the users without having them personally participate:
 
 * Process Analysis
 - Formalise and analyse the tasks that the website should help solve. What starts the process, which processes does it collaborate with and what should be delivered?
 * Self Testing
-- Often problems become appearent from just testing the solution on your own.
+- Often problems become apparent from just testing the solution on your own.
 * Anecdotes
-- There are several anecdotes about what works and what does not. There is a strong risk to get a distorted view of reality through using only this method.
+- There are several anecdotes about what works and what does not. There is a strong risk to get a distorted view of reality by using only this method.
 
-In order to ensure that the user is heard throughout the process you can get involved with actors that can speak for them. Such actors are the end users themselves, reference groups, domain experts, usability experts and web profiles such as books.
+In order to ensure that the user is heard throughout the process, you can get involved with actors that can speak for them. Such actors are the end-users themselves, reference groups, domain experts, usability experts and web profiles such as books.
 
 When the typical users are specified it is common to create personas. These are invented people created from the characteristic properties specified from the primary audience. The persona-method relies on the idea that it is more important to make the solution fit a small number of people rather than work half as good for a larger number of people.
+
+## Why is the user coming to us?
+To map motives, goals and how keen they are to solve their problem gives a hint on how popular a website might be. Who are our competitors? Are there other ways to solve the problem at hand, outside of the web? Is the main idea actually something that is necessary?
