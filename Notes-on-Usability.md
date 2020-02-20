@@ -39,4 +39,6 @@ There are plenty of models out there which instructs the steps to create a websi
 
 ## What needs to be done?
 Every website starts with an idea of an intent to do something. You must clearly specify what your intent is and who your audience is. This does however not mean that things are set in stone, during the process, insights will come forward and the specifications will evolve. Perhaps even the intent and the audience will change during this process.
-The goals of the website should be specified and preferably be put on paper.
+The goals of the website should be specified and preferably be put on paper. You should also decide a deadline for when the goals should have been reached. An evaluation should take place on each deadline. Strive to make measurable goals as this forces concrete thinking about the solution. While the process is undergoing new goals should be created and old goals should be adjusted.
+
+Start simple. To do everything at once is seldom a good idea. It is better to start small and develop your website as you go.
