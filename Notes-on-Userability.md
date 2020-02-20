@@ -30,3 +30,13 @@ Users do not want to feel at the mercy of a computer system but want to feel lik
 
 ## 8. Minimal demands of the user's memory
 Humans have a very limited ability to manage their short-time memory and therefore it is required that the display is kept simple and does not unnecessarily use up the user's memory.
+
+There are plenty of models out there which instructs the steps to create a website. Most processes to reach usability usually pass through these four steps:
+- Understanding what needs to be done.
+- Understand who the user will be.
+- Create the website.
+- Look at feedback.
+
+## What needs to be done?
+Every website starts with an idea of an intent to do something. You must clearly specify what your intent is and who your audience is. This does however not mean that things are set in stone, during the process, insights will come forward and the specifications will evolve. Perhaps even the intent and the audience will change during this process.
+The goals of the website should be specified and preferably be put on paper.
