@@ -42,3 +42,11 @@ Every website starts with an idea of an intent to do something. You must clearly
 The goals of the website should be specified and preferably be put on paper. You should also decide a deadline for when the goals should have been reached. An evaluation should take place on each deadline. Strive to make measurable goals as this forces concrete thinking about the solution. While the process is undergoing new goals should be created and old goals should be adjusted.
 
 Start simple. To do everything at once is seldom a good idea. It is better to start small and develop your website as you go.
+
+## Who is the user?
+We find the users in the intended audience. Sometimes a website reaches more people than first expected but if there is no benefit to the provider to alter the website to fit these new users demands they should not.
+To understand the user and their situation, skills and preferences is crucial when using a user-oriented process model for designing a website.
+Sometimes the users in the audience are well known already and no exploration is required. Sometimes an extensive amount of research is required to understand your audience. The easiest methods for figuring out your audience are the following:
+
+- Interviews
+* 
